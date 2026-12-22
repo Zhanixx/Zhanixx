@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Gustavo, @Zhanixx. Sistemas para a web, programas para Windows e aplicativos para Android." width="100%">
+  <img src="assets/banner-animado.svg" alt="Gustavo, @Zhanixx. Sistemas para a web, programas para Windows e aplicativos para Android." width="100%">
 </p>
 
 Oi, sou o Gustavo. Crio sistemas para a web, Windows e Android, quase sempre a partir de um problema que eu mesmo tenho.
