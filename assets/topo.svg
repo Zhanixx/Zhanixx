@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-label="Gustavo, Zhanixx. Sistemas para a web, programas para Windows e aplicativos para Android.">
+<defs>
+<clipPath id="card"><rect width="960" height="320" rx="20"/></clipPath>
+<clipPath id="nome"><text x="56" y="142" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="104" font-weight="700" letter-spacing="-3">Gustavo</text></clipPath>
+<clipPath id="linha"><rect x="50" y="216" width="620" height="60"/></clipPath>
+<filter id="b" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="52"/></filter>
+<linearGradient id="s"><stop offset="0" stop-color="#8a8a8a" stop-opacity="0"/><stop offset=".5" stop-color="#8a8a8a"/><stop offset="1" stop-color="#8a8a8a" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+.a{transform-box:fill-box;transform-origin:center;animation:a 16s ease-in-out infinite alternate}
+.a2{animation-duration:21s;animation-direction:alternate-reverse}.a3{animation-duration:26s}
+@keyframes a{from{transform:translate(-70px,-16px) rotate(-10deg) scale(1)}to{transform:translate(80px,26px) rotate(12deg) scale(1.25,1.1)}}
+.shine{animation:s 6s ease-in-out infinite}
+@keyframes s{0%,35%{transform:translateX(-260px)}85%,100%{transform:translateX(620px)}}
+.r{opacity:0;animation:r 9s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes r{0%{transform:translateY(48px);opacity:0}6%,30%{transform:none;opacity:1}36%,100%{transform:translateY(-48px);opacity:0}}
+.z{stroke-dasharray:1;animation:z 1.6s cubic-bezier(.22,1,.36,1) both}
+@keyframes z{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.a,.shine,.r,.z{animation:none}.shine{opacity:0}.r1{opacity:1}}
+</style>
+<g clip-path="url(#card)"><rect width="960" height="320" fill="#161616"/>
+<g filter="url(#b)"><ellipse class="a" cx="690" cy="40" rx="260" ry="62" fill="#9a9a9a" opacity=".45"/><ellipse class="a a2" cx="830" cy="150" rx="230" ry="70" fill="#6e6e6e" opacity=".5"/><ellipse class="a a3" cx="520" cy="10" rx="240" ry="48" fill="#c4c4c4" opacity=".22"/></g>
+<path class="z" pathLength="1" d="M60 68h122c15 0 21 18 10 27L64 161c-11 9-5 27 10 27h122" transform="translate(690 30)" fill="none" stroke="#d4d4d4" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="142" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="104" font-weight="700" letter-spacing="-3" fill="#f5f5f5">Gustavo</text>
+<g clip-path="url(#nome)"><rect class="shine" x="0" y="30" width="260" height="150" fill="url(#s)"/></g>
+<text x="60" y="188" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="600" fill="#d4d4d4">@Zhanixx</text>
+<g clip-path="url(#linha)"><text class="r r1" style="animation-delay:0s" x="60" y="257" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="38" fill="#f5f5f5">Sistemas para a web</text><text class="r r2" style="animation-delay:3s" x="60" y="257" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="38" fill="#f5f5f5">Programas para Windows</text><text class="r r3" style="animation-delay:6s" x="60" y="257" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="38" fill="#f5f5f5">Aplicativos para Android</text></g>
+</g></svg>
